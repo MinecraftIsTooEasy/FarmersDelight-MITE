@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "vectorwing.farmersdelight.mixin.compat",
+  "compatibilityLevel": "JAVA_17",
+  "target": "DEFAULT",
+  "minVersion": "0.8.3",
+  "mixins": [
+    "EntityOcelotVanillaTamingMixin",
+    "EntityOcelotBEXCompatMixin"
+  ],
+  "plugin": "vectorwing.farmersdelight.compat.FarmersDelightMixinPlugin",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

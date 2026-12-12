@@ -1,0 +1,75 @@
+{
+  "parent": "farmersdelight:main/root",
+  "criteria": {
+    "flint_knife": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "farmersdelight:flint_knife"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "golden_knife": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "farmersdelight:golden_knife"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "iron_knife": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "farmersdelight:iron_knife"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "copper_knife": {"conditions": {"items": [{"items": ["farmersdelight:copper_knife"]}]}, "trigger": "minecraft:inventory_changed"},
+    "silver_knife": {"conditions": {"items": [{"items": ["farmersdelight:silver_knife"]}]}, "trigger": "minecraft:inventory_changed"},
+    "ancient_metal_knife": {"conditions": {"items": [{"items": ["farmersdelight:ancient_metal_knife"]}]}, "trigger": "minecraft:inventory_changed"},
+    "mithril_knife": {"conditions": {"items": [{"items": ["farmersdelight:mithril_knife"]}]}, "trigger": "minecraft:inventory_changed"},
+    "adamantium_knife": {"conditions": {"items": [{"items": ["farmersdelight:adamantium_knife"]}]}, "trigger": "minecraft:inventory_changed"}
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.farmersdelight.craft_knife.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "farmersdelight:flint_knife",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.farmersdelight.craft_knife.title"
+    }
+  },
+  "requirements": [
+    [
+      "flint_knife",
+      "iron_knife",
+      "golden_knife",
+      "copper_knife",
+      "silver_knife",
+      "ancient_metal_knife",
+      "mithril_knife",
+      "adamantium_knife"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

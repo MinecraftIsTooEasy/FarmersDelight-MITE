@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"m":{"item":"minecraft:copper_ingot"},"s":{"item":"minecraft:stick"}},"pattern":["m","s"],"result":{"item":"farmersdelight:copper_knife"},"show_notification":true}

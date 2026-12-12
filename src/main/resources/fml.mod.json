@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "depends": {
+    "fishmodloader": ">=3.4.2",
+    "rusted_iron_core": ">=1.6.2",
+    "waterlogged_blocks": ">=1.0.1"
+  },
+  "environment": "*",
+  "description": "A cozy farming and cooking expansion for Minecraft!",
+  "authors": [
+    "vectorwing",
+    "Inf1nlty"
+  ],
+  "entrypoints": {
+    "main": [
+      "vectorwing.farmersdelight.FarmersDelightMod"
+    ],
+    "client": [
+      "vectorwing.farmersdelight.client.FarmersDelightClient"
+    ],
+    "modmenu": [
+      "vectorwing.farmersdelight.compat.ModMenuImpl"
+    ],
+    "emi": [
+      "vectorwing.farmersdelight.integration.emi.FDEmiPlugin"
+    ],
+    "carryon": [
+      "vectorwing.farmersdelight.compat.FDCarryOnPlugin"
+    ]
+  },
+  "mixins": [
+    "farmersdelight.mixins.json",
+    "farmersdelight.compat.mixins.json"
+  ],
+  "accessWidener": "farmersdelight.accesswidener"
+}

@@ -1,0 +1,105 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "futuremite"
+        }
+      ],
+      "advancement": {
+        "parent": "farmersdelight:main/root",
+        "criteria": {
+          "campfire": {
+            "conditions": {
+              "location": [
+                {
+                  "block": "minecraft:campfire",
+                  "condition": "minecraft:block_state_property"
+                }
+              ]
+            },
+            "trigger": "minecraft:placed_block"
+          },
+          "soul_campfire": {
+            "conditions": {
+              "location": [
+                {
+                  "block": "minecraft:soul_campfire",
+                  "condition": "minecraft:block_state_property"
+                }
+              ]
+            },
+            "trigger": "minecraft:placed_block"
+          }
+        },
+        "display": {
+          "announce_to_chat": true,
+          "description": {
+            "translate": "advancements.farmersdelight.place_campfire.description"
+          },
+          "frame": "task",
+          "hidden": false,
+          "icon": {
+            "item": "minecraft:campfire"
+          },
+          "show_toast": true,
+          "title": {
+            "translate": "advancements.farmersdelight.place_campfire.title"
+          }
+        },
+        "requirements": [
+          [
+            "campfire",
+            "soul_campfire"
+          ]
+        ],
+        "sends_telemetry_event": true
+      }
+    },
+    {
+      "conditions": [
+        {
+          "type": "forge:true"
+        }
+      ],
+      "advancement": {
+        "parent": "farmersdelight:main/root",
+        "criteria": {
+          "stove": {
+            "conditions": {
+              "location": [
+                {
+                  "block": "farmersdelight:stove",
+                  "condition": "minecraft:block_state_property"
+                }
+              ]
+            },
+            "trigger": "minecraft:placed_block"
+          }
+        },
+        "display": {
+          "announce_to_chat": true,
+          "description": {
+            "translate": "advancements.farmersdelight.place_stove.description"
+          },
+          "frame": "task",
+          "hidden": false,
+          "icon": {
+            "item": "farmersdelight:stove"
+          },
+          "show_toast": true,
+          "title": {
+            "translate": "advancements.farmersdelight.place_stove.title"
+          }
+        },
+        "requirements": [
+          [
+            "stove"
+          ]
+        ],
+        "sends_telemetry_event": true
+      }
+    }
+  ]
+}

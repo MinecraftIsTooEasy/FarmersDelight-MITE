@@ -1,0 +1,30 @@
+{
+  "parent": "farmersdelight:main/harvest_ropelogged_tomato",
+  "criteria": {
+    "hit_raider_with_rotten_tomato": {
+      "conditions": {},
+      "trigger": "farmersdelight:hit_raider_with_rotten_tomato"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.farmersdelight.hit_raider_with_rotten_tomato.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "farmersdelight:rotten_tomato"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.farmersdelight.hit_raider_with_rotten_tomato.title"
+    }
+  },
+  "requirements": [
+    [
+      "hit_raider_with_rotten_tomato"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
