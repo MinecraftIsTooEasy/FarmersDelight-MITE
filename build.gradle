@@ -50,7 +50,7 @@ dependencies {
 
     implementation "com.github.MinecraftIsTooEasy:ManyLib:2.3.1"
     implementation "com.github.MinecraftIsTooEasy:ModMenu:10.1.1"
-    implementation "org.moddedmite:rusted-iron-core:1.6.1"
+    implementation "org.moddedmite:rusted-iron-core:1.6.2"
     implementation "org.moddedmite:waterlogged-blocks:1.0.1"
     // Optional Future-MITE API artifact; recipes remain gated by hasMod("futuremite").
     compileOnly "org.moddedmite:future-mite:1.1.3"
@@ -69,7 +69,7 @@ dependencies {
     localRuntime "com.github.MinecraftIsTooEasy:BetterTips:1.5.1"
     localRuntime "com.github.MinecraftIsTooEasy:Waila:2.0.8"
     localRuntime "com.github.MinecraftIsTooEasy:ExtraGui:1.3.7"
-    localRuntime "org.moddedmite:modern-mite:3.8.2"
+    localRuntime "org.moddedmite:modern-mite:3.8.4"
     localRuntime "org.moddedmite:omc:3.0.2"
     localRuntime "org.moddedmite:ommc:1.4.6"
 }
